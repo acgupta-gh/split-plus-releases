@@ -1,8 +1,8 @@
 {
   "app": "Split+",
-  "version": "2.2.1",
-  "url": "https://github.com/acgupta-gh/split-plus-releases/releases/download/v2.2.1/SplitPlus_Setup_2.2.1.exe",
-  "sha256": "8b624b6623097a106ca43003822b771163d911db431c6c6172bc647ce801613a",
-  "size": 77077517,
-  "notes": "- **Split+ is free software.** It is released under the GNU Affero General\n  Public License 3.0 (it uses PyMuPDF, which is under the same licence). The\n  source code of each version is public at\n  https://github.com/acgupta-gh/split-plus-source. Split+ comes with NO\n  WARRANTY.\n- **Licences included.** The installer shows the licence, and the program\n  folder now holds `LICENSE.txt` and `THIRD-PARTY-LICENCES.txt`, the licences\n  of everything Split+ includes (Python, PyMuPDF and MuPDF, Qt for Python,\n  OpenCV, NumPy, PyWinRT). Help > About says so and links to the source.\n- The installer no longer carries two packages Split+ never used.\n- Also includes everything in 2.2.0 (join parts, new logo, start-up, History),\n  which was not published as a download."
+  "version": "2.3.0",
+  "url": "https://github.com/acgupta-gh/split-plus-releases/releases/download/v2.3.0/SplitPlus_Setup_2.3.0.exe",
+  "sha256": "15514a115f409eafea20435484587c4c8847720542c3abf34d2f86cef08f1216",
+  "size": 76344602,
+  "notes": "- **Cleaner chapter names.** Where the contents page is badly scanned, the\n  name now comes from the chapter's own first page, so names like\n  \"Special Purpos~ Books I-Cash Bciok\" or \"0 Accounting Equation\" come out\n  right. Words run together (\"RecordingofTransactions\") are split, and a\n  number in front of a name (\"Chapter-3:\", \"1.\") goes into the chapter number.\n- **No false chapter inside a chapter.** A heading on a page that the book\n  itself numbers as part of a chapter (page 20.4 of chapter 20) is no longer\n  made a new chapter.\n- **Far fewer questions.** Guessed parts (MCQs, exercises) are asked about\n  only when you save parts as files of their own; bad-scan notes are on the\n  Rescan list only. On a 780-page book, Needs you went from 78 to 3.\n- **Easier correcting.** In the chapter panel you can type the name (or\n  press F2), the chapter number, and the first and last page; \"1 page\n  earlier / later\" and \"Join with the one before\" are next to them. Every\n  change says what it did, and Ctrl+Z (Chapters > Undo) takes it back.\n- The Needs you bar now has a button for possible chapters to decide.\n- Fixed: for a few seconds after each notice, keyboard shortcuts did nothing."
 }
