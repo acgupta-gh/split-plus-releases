@@ -1,8 +1,8 @@
 {
   "app": "Split+",
-  "version": "2.5.0",
-  "url": "https://github.com/acgupta-gh/split-plus-releases/releases/download/v2.5.0/SplitPlus_Setup_2.5.0.exe",
-  "sha256": "361eeea9db70ade3eb7e5da55dad2336021f7c7a6094fd4fcc2004021cf9eee0",
-  "size": 76451349,
-  "notes": "- **Nothing is lost by accident.** Removing a book whose changes are not\n  exported asks first. Replace lists the files it will overwrite before it\n  does anything.\n- **Split into parts** has Cancel (puts back every line and turn, and Ctrl+Z\n  brings them back again), \"Done, keep changes\", right-click on a page or a\n  line, page turns (Ctrl+R / Ctrl+Shift+R / Ctrl+U) and buttons for Keep,\n  Remove, Keep all, Remove all and No parts.\n- **Review** has Undo, Previous and Next buttons.\n- **Join parts** can be stopped; nothing is saved and the parts are not touched.\n- **Needs you:** a page that may be sideways can be turned by hand, with an\n  Undo button beside it. The plan has an Undo button too.\n- **All pages:** Leave out / Keep act on all the picked pages, as one Ctrl+Z step.\n- **Right-click** on History, By chapter and Rescan rows.\n- **Fixed:** Ctrl+Z after \"Leave page out\" or \"Keep page\" undid the change\n  before it instead."
+  "version": "2.6.0",
+  "url": "https://github.com/acgupta-gh/split-plus-releases/releases/download/v2.6.0/SplitPlus_Setup_2.6.0.exe",
+  "sha256": "e6077e0d154b2f0d6bed3b5f387abd7b63150054dc5fa469732ce505edcf0ee8",
+  "size": 77237269,
+  "notes": "- **Welcome card** on a first install: what Split+ does in three steps and\n  its own words in plain English (Help > Welcome guide opens it again).\n  Hover over Needs you, Fixed for you, Rescan list, a \"check\" mark or\n  Re-analyse for what it means.\n- **Help > Report a problem** copies what went wrong (your home folder is\n  hidden) and opens the problem page on GitHub, ready to paste.\n- **The Export button counts the files really written:** front matter that is\n  not written is no longer counted, and a paper with its marking scheme in\n  one file counts once.\n- **A page shared by two chapters** (cut half-way down) is marked on both rows.\n- **A damaged PDF** that Split+ had to repair to read now says so.\n- **Updates come only from Split+'s own releases page.** The \"Update\n  source...\" button is gone.\n- **Re-analyse asks first** when the book has changes not exported yet.\n- **Split into parts on a chapter file** lists the parts Split+ found far down\n  the file (with their page), so they are seen.\n- Plainer words on the Output tab (\"Class folders\", \"Book - Ch-06 - Title\").\n- Checks: quick (screens only; chapter finding and export unchanged since 2.5.0)"
 }
