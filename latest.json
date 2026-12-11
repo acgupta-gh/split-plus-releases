@@ -1,8 +1,8 @@
 {
   "app": "Split+",
-  "version": "2.6.0",
-  "url": "https://github.com/acgupta-gh/split-plus-releases/releases/download/v2.6.0/SplitPlus_Setup_2.6.0.exe",
-  "sha256": "e6077e0d154b2f0d6bed3b5f387abd7b63150054dc5fa469732ce505edcf0ee8",
-  "size": 77237269,
-  "notes": "- **Welcome card** on a first install: what Split+ does in three steps and\n  its own words in plain English (Help > Welcome guide opens it again).\n  Hover over Needs you, Fixed for you, Rescan list, a \"check\" mark or\n  Re-analyse for what it means.\n- **Help > Report a problem** copies what went wrong (your home folder is\n  hidden) and opens the problem page on GitHub, ready to paste.\n- **The Export button counts the files really written:** front matter that is\n  not written is no longer counted, and a paper with its marking scheme in\n  one file counts once.\n- **A page shared by two chapters** (cut half-way down) is marked on both rows.\n- **A damaged PDF** that Split+ had to repair to read now says so.\n- **Updates come only from Split+'s own releases page.** The \"Update\n  source...\" button is gone.\n- **Re-analyse asks first** when the book has changes not exported yet.\n- **Split into parts on a chapter file** lists the parts Split+ found far down\n  the file (with their page), so they are seen.\n- Plainer words on the Output tab (\"Class folders\", \"Book - Ch-06 - Title\").\n- Checks: quick (screens only; chapter finding and export unchanged since 2.5.0)"
+  "version": "2.7.0",
+  "url": "https://github.com/acgupta-gh/split-plus-releases/releases/download/v2.7.0/SplitPlus_Setup_2.7.0.exe",
+  "sha256": "e9e4cf3acb2a022028edbaec4d111207e4291767d5ffb29161ef831048c75cf0",
+  "size": 76492588,
+  "notes": "- **A chapter keeps its own opener.** In books where a \"Unit 2\" line and a\n  big chapter number sit above the chapter title, they now go into that\n  chapter's file, not the end of the chapter before.\n- **Join only is a tool of its own.** Choose the joined file's name and\n  folder; it never overwrites a file. Right-click a file to move it up or\n  down or take it out.\n- **Join sets in a folder** (Home tab): finds every set of parts in a folder\n  by their names and joins each into one PDF, one after another; a set that\n  is already joined comes unticked. \"Leave out a page scanned twice\" is on.\n- Plainer words when joining (\"files\", not \"parts of one book\").\n- Checks: full (prodcheck prodcheck_20261211_152757.json)"
 }
