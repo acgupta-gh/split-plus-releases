@@ -1,8 +1,8 @@
 {
   "app": "Split+",
-  "version": "2.7.0",
-  "url": "https://github.com/acgupta-gh/split-plus-releases/releases/download/v2.7.0/SplitPlus_Setup_2.7.0.exe",
-  "sha256": "e9e4cf3acb2a022028edbaec4d111207e4291767d5ffb29161ef831048c75cf0",
-  "size": 76492588,
-  "notes": "- **A chapter keeps its own opener.** In books where a \"Unit 2\" line and a\n  big chapter number sit above the chapter title, they now go into that\n  chapter's file, not the end of the chapter before.\n- **Join only is a tool of its own.** Choose the joined file's name and\n  folder; it never overwrites a file. Right-click a file to move it up or\n  down or take it out.\n- **Join sets in a folder** (Home tab): finds every set of parts in a folder\n  by their names and joins each into one PDF, one after another; a set that\n  is already joined comes unticked. \"Leave out a page scanned twice\" is on.\n- Plainer words when joining (\"files\", not \"parts of one book\").\n- Checks: full (prodcheck prodcheck_20261211_152757.json)"
+  "version": "2.7.1",
+  "url": "https://github.com/acgupta-gh/split-plus-releases/releases/download/v2.7.1/SplitPlus_Setup_2.7.1.exe",
+  "sha256": "6045996a79d2cafd368417e05b410e9ac940ebad4feafdc768a8038bb5b8fb5f",
+  "size": 76503789,
+  "notes": "- **Part lines follow a turned page.** When a page is turned (by you, by\n  Undo, or by the page checks), the guessed part lines on it are measured\n  again on the page as it will be saved, so a part file no longer starts at\n  a line found on the sideways page.\n- Checks: quick (screens only; chapter finding and export unchanged since 2.7.0)"
 }
