@@ -1,8 +1,8 @@
 {
   "app": "Split+",
-  "version": "2.7.1",
-  "url": "https://github.com/acgupta-gh/split-plus-releases/releases/download/v2.7.1/SplitPlus_Setup_2.7.1.exe",
-  "sha256": "6045996a79d2cafd368417e05b410e9ac940ebad4feafdc768a8038bb5b8fb5f",
-  "size": 76503789,
-  "notes": "- **Part lines follow a turned page.** When a page is turned (by you, by\n  Undo, or by the page checks), the guessed part lines on it are measured\n  again on the page as it will be saved, so a part file no longer starts at\n  a line found on the sideways page.\n- Checks: quick (screens only; chapter finding and export unchanged since 2.7.0)"
+  "version": "2.8.0",
+  "url": "https://github.com/acgupta-gh/split-plus-releases/releases/download/v2.8.0/SplitPlus_Setup_2.8.0.exe",
+  "sha256": "9e3dd3bad06f6cb8790c37e70b767100dd486c76cf4cf4bbf50862327d66fb77",
+  "size": 77324238,
+  "notes": "- **Three steps above the chapter list:** Check, Make, Export.\n- **One Output tab** for how files are saved; rarely used settings are\n  under More.\n- **Questions are picture cards** answered Yes or No, with one answer for a\n  whole group.\n- **Better chapter starts** in books scanned sideways, and from the page\n  numbers printed in the book.\n- **Fewer false parts** inside chapters.\n- **\"Fixed for you\" says what was checked.**\n- Fixed: the window could lock up if books arrived while its first pictures\n  were loading.\n- Checks: full (prodcheck prodcheck_20261212_131548.json, one book rerun alone\n  prodcheck_20261212_151632.json)"
 }
