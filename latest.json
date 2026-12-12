@@ -1,8 +1,8 @@
 {
   "app": "Split+",
-  "version": "2.8.0",
-  "url": "https://github.com/acgupta-gh/split-plus-releases/releases/download/v2.8.0/SplitPlus_Setup_2.8.0.exe",
-  "sha256": "9e3dd3bad06f6cb8790c37e70b767100dd486c76cf4cf4bbf50862327d66fb77",
-  "size": 77324238,
-  "notes": "- **Three steps above the chapter list:** Check, Make, Export.\n- **One Output tab** for how files are saved; rarely used settings are\n  under More.\n- **Questions are picture cards** answered Yes or No, with one answer for a\n  whole group.\n- **Better chapter starts** in books scanned sideways, and from the page\n  numbers printed in the book.\n- **Fewer false parts** inside chapters.\n- **\"Fixed for you\" says what was checked.**\n- Fixed: the window could lock up if books arrived while its first pictures\n  were loading.\n- Checks: full (prodcheck prodcheck_20261212_131548.json, one book rerun alone\n  prodcheck_20261212_151632.json)"
+  "version": "2.9.0",
+  "url": "https://github.com/acgupta-gh/split-plus-releases/releases/download/v2.9.0/SplitPlus_Setup_2.9.0.exe",
+  "sha256": "388bba84cc20b52f601fcca124c9a699a8a54c7e096b9e353edb23ded55e9b11",
+  "size": 77387669,
+  "notes": "- **Better chapters in a book Split+ has not seen.** The whole contents list\n  is now fitted to the book at once, so running headers are no longer taken\n  for chapters. A contents page whose hidden text is incomplete is read from\n  its picture.\n- **Chapter table** (Ctrl+T): type the page each chapter starts on. An amber\n  bar says when the chapters do not add up.\n- **One Review screen** goes through every chapter: number, name, parts and\n  the start page, with the page before shown beside it. Cancel puts the whole\n  book back as it was.\n- **Two export buttons:** \"Export chapters\" and \"Export chapters + parts\".\n- Fewer false \"chapters do not add up\" warnings.\n- Checks: full (tools.checks)"
 }
