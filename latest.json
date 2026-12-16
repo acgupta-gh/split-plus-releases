@@ -1,8 +1,8 @@
 {
   "app": "Split+",
-  "version": "2.9.1",
-  "url": "https://github.com/acgupta-gh/split-plus-releases/releases/download/v2.9.1/SplitPlus_Setup_2.9.1.exe",
-  "sha256": "4848c6732d6ce26ac8846301d9d2a56914131a79e8bf27dc48972d50299edee1",
-  "size": 77389441,
-  "notes": "Fixes from a full check of 2.9 (32 items).\n\n- **Replace is safe and tidy.** It no longer deletes the part files of an\n  earlier export when you export chapters only; it takes away the old files of\n  a renamed, joined or split chapter (only files Split+ wrote and you have not\n  changed) and lists them before you answer; it never writes over another\n  book's files that share the name; and it stops before writing anything when\n  one of the files is open in another program.\n- **Undo keeps everything.** Ctrl+Z no longer loses the parts found while you\n  were editing; \"Undo learned\" and Fixed for you's Undo are Ctrl+Z steps.\n- **Chapter table:** renaming a chapter with no number no longer shows an\n  error; Appendix, Project Work and Answers keep their own rows; an empty first\n  row must be filled in or removed.\n- **Parts are found again at once** after you move a start, not after the page\n  checks.\n- Clearer words and boxes on several screens; the smallest window shows every\n  button.\n- Also: a second join of the same files, a damaged settings file, By chapter's\n  growing \"(2)\" files, an update download kept when Split+ is busy, and a\n  chapter's missing first page now on the Rescan list.\n- Checks: full (tools.checks)"
+  "version": "2.9.2",
+  "url": "https://github.com/acgupta-gh/split-plus-releases/releases/download/v2.9.2/SplitPlus_Setup_2.9.2.exe",
+  "sha256": "b3f1e24b57f912131ee3bb10edf895384972363703c13b4f8bc1c9db8b04a8f1",
+  "size": 77408184,
+  "notes": "- **A chapter that starts part way down a page** is found again when you turn\n  that page, so the two files are cut in the right place.\n- **Chapter table:** \"Use these pages\" no longer replaces the chapter names on\n  screen (including ones you typed) with the contents page's own wording.\n- The record of your corrections now says which page turns were yours.\n- Checks: full (tools.checks)"
 }
