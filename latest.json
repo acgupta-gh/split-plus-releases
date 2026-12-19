@@ -1,8 +1,8 @@
 {
   "app": "Split+",
-  "version": "2.14.0",
-  "url": "https://github.com/acgupta-gh/split-plus-releases/releases/download/v2.14.0/SplitPlus_Setup_2.14.0.exe",
-  "sha256": "1cf61d88f8c8601e1c3e4b2c5d150dcc3fc3fc09de4706e2fba246336faf480e",
-  "size": 77591510,
-  "notes": "The window stays quick, your work is kept after closing, and fewer things to find.\n\n- **No more freezing while a book is read.** The search for parts runs in helper\n  processes of its own, so clicks are answered at once. It is also about twice\n  as fast, and exporting is about a third faster, with the same files.\n- **Unfinished work comes back.** Open books and every change not exported yet\n  are kept a moment after each change and put back the next time Split+ starts.\n  A book whose PDF was moved or renamed gets its changes back when you add it\n  again; if its drive is not connected, they wait.\n- **Keep a chapter whole:** right-click a chapter (an appendix, say) to leave it\n  without parts.\n- **Files deleted since the last export are noticed:** the book opens with your\n  earlier choices, ready to split again, and Export can write only the missing\n  files.\n- **A safer Replace:** it lists what is overwritten, removed or missing first,\n  never takes the files of chapters you left unticked, and never removes or\n  writes over a file you have marked up without saying so.\n- **Redo** (Ctrl+Y), beside Undo at the top; Undo now goes back 200 steps.\n- **Simpler screens:** one name for Review, one question before export, a shorter\n  Output tab, the Pages tab in working order (it comes forward with All pages),\n  and the chapter menu in order.\n- **Split in two** shows the last page of the first part and the first page of\n  the second. **Straighten** turns the page the way you drag.\n- **Fixed: a scan whose page sizes are off by a hair could not be exported in\n  parts** (\"CropBox not in MediaBox\"): one such page stopped the whole export.\n- Checks: full (tools.checks)"
+  "version": "2.14.1",
+  "url": "https://github.com/acgupta-gh/split-plus-releases/releases/download/v2.14.1/SplitPlus_Setup_2.14.1.exe",
+  "sha256": "0c96d6ceb6f4a66a21a61d462376d774623adff0b440542a3e0f73d928151f2b",
+  "size": 77601191,
+  "notes": "- **Each part is listed once.** When a book you had split before was opened again,\n  the headings Split+ found were shown as guesses beside your own lines for the\n  same parts. A book exported by 2.13 or 2.14 and opened again would also have\n  given extra part files holding only a heading. A guess that is the same part as\n  a line of yours now gives way to it.\n- A part line placed on a guess takes that guess's name.\n- Checks: full (tools.checks)"
 }
