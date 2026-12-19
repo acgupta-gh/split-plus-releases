@@ -1,8 +1,8 @@
 {
   "app": "Split+",
-  "version": "2.14.1",
-  "url": "https://github.com/acgupta-gh/split-plus-releases/releases/download/v2.14.1/SplitPlus_Setup_2.14.1.exe",
-  "sha256": "0c96d6ceb6f4a66a21a61d462376d774623adff0b440542a3e0f73d928151f2b",
-  "size": 77601191,
-  "notes": "- **Each part is listed once.** When a book you had split before was opened again,\n  the headings Split+ found were shown as guesses beside your own lines for the\n  same parts. A book exported by 2.13 or 2.14 and opened again would also have\n  given extra part files holding only a heading. A guess that is the same part as\n  a line of yours now gives way to it.\n- A part line placed on a guess takes that guess's name.\n- Checks: full (tools.checks)"
+  "version": "2.14.2",
+  "url": "https://github.com/acgupta-gh/split-plus-releases/releases/download/v2.14.2/SplitPlus_Setup_2.14.2.exe",
+  "sha256": "8cc3af1121a2475ab82c2e2e5cda3b694ad156154ccd13e0dc5502198af115bc",
+  "size": 77598347,
+  "notes": "- **Scanned books export much faster.** Every smaller file is still checked page\n  by page against the full one, but a scan that is the very same picture in both\n  is no longer unpacked twice for it. A 408-page scan: 4 minutes to 36 seconds;\n  with its parts as files, 8 minutes to about 1. The files are the same as before.\n- Checks: full (tools.checks)"
 }
