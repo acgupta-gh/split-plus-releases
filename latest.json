@@ -1,8 +1,8 @@
 {
   "app": "Split+",
-  "version": "2.14.2",
-  "url": "https://github.com/acgupta-gh/split-plus-releases/releases/download/v2.14.2/SplitPlus_Setup_2.14.2.exe",
-  "sha256": "8cc3af1121a2475ab82c2e2e5cda3b694ad156154ccd13e0dc5502198af115bc",
-  "size": 77598347,
-  "notes": "- **Scanned books export much faster.** Every smaller file is still checked page\n  by page against the full one, but a scan that is the very same picture in both\n  is no longer unpacked twice for it. A 408-page scan: 4 minutes to 36 seconds;\n  with its parts as files, 8 minutes to about 1. The files are the same as before.\n- Checks: full (tools.checks)"
+  "version": "2.14.3",
+  "url": "https://github.com/acgupta-gh/split-plus-releases/releases/download/v2.14.3/SplitPlus_Setup_2.14.3.exe",
+  "sha256": "3d7d4a16a01f7211b6d9f0b06bde8f06727ee08d3cf170e8941f65a1c63adc24",
+  "size": 77637088,
+  "notes": "- **What you do while Split+ looks for parts is kept.** Names, numbers, ticks and\n  removed chapters changed during the search, and Undo and Review's Cancel after it,\n  no longer lose the parts found or your changes. Pages are read once: a change to\n  the chapters no longer starts the long search again.\n- **Chapter table:** a number you typed or cleared stays, and a chapter whose pages\n  you change keeps its tick, its Part and its own part lines. Your numbers come back\n  when the same book is opened again.\n- **Replace is safer.** An export that stops half-way is recorded, so \"Only the\n  missing files\" cannot mix old and new. If you changed an exported file yourself\n  (your own notes), Split+ says so and asks before replacing it.\n- **Colours stay as in the book.** On some books tints and watermarks came out paler\n  or darker, a hidden layer could show, and buttons and fill-in boxes were in the\n  first file only. The same for joined PDFs and \"One PDF per chapter\".\n- Each export is now also compared with the book itself; a page that does not look\n  the same is named in the result.\n- **A scanned page Windows fails to read is read again.** Before, it was taken for an\n  empty page, and a chapter could go to the wrong page and still be called sure. If a\n  page stays unread, the chapters near it are under Questions and Split+ names the page.\n- A renamed PDF opened just as Split+ starts is no longer called missing for a moment.\n- Books made of thousands of little pictures export in seconds, not minutes, and\n  reading pages for parts takes about a fifth less work.\n- Checks: full (tools.checks)"
 }
