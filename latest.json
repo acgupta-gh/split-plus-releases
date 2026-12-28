@@ -1,8 +1,8 @@
 {
   "app": "Split+",
-  "version": "2.18.1",
-  "url": "https://github.com/acgupta-gh/split-plus-releases/releases/download/v2.18.1/SplitPlus_Setup_2.18.1.exe",
-  "sha256": "ab144717b3e102f4c983512c0b890efdc3547b66c787bcf8d8443926cd58d8bc",
-  "size": 77884496,
-  "notes": "- **A disk that fails for a moment no longer costs you pages.** If the drive could not be read while an\n  export was copying pages, white pages could go into the files, over good older ones too, and Split+ said\n  \"done\". The export now stops and says that the book can no longer be read; files not yet replaced stay\n  as they were. The same for joining PDFs and for By chapter, and when another program changes the\n  book during an export.\n- **One damaged page no longer stops the export.** Every chapter is written. A picture of the damaged page\n  stands in its place or, when nothing of it can be drawn, a page that says so; the result names it.\n- **A damaged page is not taken for a blank one.** Such a page often shows as white paper and was left out\n  without a word. It is now kept and named in Needs you. Real blank pages are left out as before.\n- **A book with a damaged form list or a missing page** is exported as it should be, or the reason is said.\n- Checks: full (tools.checks)"
+  "version": "2.19.0",
+  "url": "https://github.com/acgupta-gh/split-plus-releases/releases/download/v2.19.0/SplitPlus_Setup_2.19.0.exe",
+  "sha256": "cd9e51b3c2be74ac23ba1d3d2a11e0571375805e98eb28f927dbfa9dfc7a1bd5",
+  "size": 77893351,
+  "notes": "- **Folders by part.** When parts are saved as files, Output > More now lets you choose where they go. By chapter: a\n  folder for each chapter with its parts, as before. By part: a folder for each part, for example \"MCQs\", with one\n  file for each chapter, named after the chapter (\"Ch-04 - Goodwill\"). Both: the two side by side; the part files then\n  take up twice the space. By chapter stays the choice until you change it, and its files are named as before.\n- **Shift+Up and Shift+Down in Review** move the picked part line to the next white space on the page.\n- **Shift+F2 in Review** names the chapter also while a part is picked.\n- **A message no longer covers the buttons in Review.**\n- **\"Split this chapter\":** type the page and press Enter.\n- Checks: full (tools.checks)"
 }
