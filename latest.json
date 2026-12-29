@@ -1,8 +1,8 @@
 {
   "app": "Split+",
-  "version": "2.19.0",
-  "url": "https://github.com/acgupta-gh/split-plus-releases/releases/download/v2.19.0/SplitPlus_Setup_2.19.0.exe",
-  "sha256": "cd9e51b3c2be74ac23ba1d3d2a11e0571375805e98eb28f927dbfa9dfc7a1bd5",
-  "size": 77893351,
-  "notes": "- **Folders by part.** When parts are saved as files, Output > More now lets you choose where they go. By chapter: a\n  folder for each chapter with its parts, as before. By part: a folder for each part, for example \"MCQs\", with one\n  file for each chapter, named after the chapter (\"Ch-04 - Goodwill\"). Both: the two side by side; the part files then\n  take up twice the space. By chapter stays the choice until you change it, and its files are named as before.\n- **Shift+Up and Shift+Down in Review** move the picked part line to the next white space on the page.\n- **Shift+F2 in Review** names the chapter also while a part is picked.\n- **A message no longer covers the buttons in Review.**\n- **\"Split this chapter\":** type the page and press Enter.\n- Checks: full (tools.checks)"
+  "version": "2.20.0",
+  "url": "https://github.com/acgupta-gh/split-plus-releases/releases/download/v2.20.0/SplitPlus_Setup_2.20.0.exe",
+  "sha256": "3226334312f5ad784df34504455b754621907f1238b2ce77b839d2a66ede920b",
+  "size": 78361422,
+  "notes": "- **New screens, beside the ones you know.** Split+ opens as before. The button \"New screens (F12)\" at the top, or the\n  key F12, changes to them; \"Old screens\" or F12 changes back. The book, your changes and Undo stay the same on both,\n  and so do the files that are made. Split+ opens next time on the screens you left it on.\n- **On the new screens** the questions come first, then every chapter to look at, with its pages large in the middle.\n  Enter says yes and goes to the next one. A table of all chapters (Tab), all pages (G), all parts (W), bad pages (B),\n  History, By chapter and the settings open from the same bar. The \"?\" key lists every key.\n- **Names of parts:** a small slip in a part's name is mended with Enter.\n- **The message about a book that looks like one already split** reads properly.\n- Checks: full (tools.checks)"
 }
