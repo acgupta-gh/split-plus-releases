@@ -1,8 +1,8 @@
 {
   "app": "Split+",
-  "version": "2.21.0",
-  "url": "https://github.com/acgupta-gh/split-plus-releases/releases/download/v2.21.0/SplitPlus_Setup_2.21.0.exe",
-  "sha256": "2613ba0968ccbc0ace6b07a91e9792f7bc86aeace620dfc18046ff4477e1b44b",
-  "size": 78401812,
-  "notes": "- **Check the parts of every chapter (new screens).** After the chapter starts, Split+ shows one chapter at a time with\n  all its parts side by side. Enter says they are right. Names, joins, moves, new parts and parts to leave out can be\n  corrected from there, and you come back to the same chapter. It also says when a chapter lacks a part that the others\n  have. \"Skip this check\" leaves it out for this book.\n- **Any page can be shown large (new screens):** press its small picture, or choose \"Show it large\". The pages before\n  the first chapter too.\n- **Material after the last chapter is an appendix.** Where the book's own contents list gives it no chapter number and\n  its own page numbers, its files are named \"Appendix 01\" and no longer \"Ch-08\". Its \"Part A\" and \"Part B\" are parts\n  of it, not chapters.\n- **More parts are found:** headings printed white on a dark or grey bar, \"Short Question Answers\", \"Self Practice\n  Questions\", \"Solutions for Practice Questions\" and others. Fewer false parts on pages of answers.\n- **A part no longer begins in the middle of its own heading** in scans that hold the heading twice.\n- Checks: full (tools.checks)"
+  "version": "2.22.0",
+  "url": "https://github.com/acgupta-gh/split-plus-releases/releases/download/v2.22.0/SplitPlus_Setup_2.22.0.exe",
+  "sha256": "04cfdfb6d708036514915eabbcceaea870e638ac1ae762eac378ea371d1736cd",
+  "size": 78412814,
+  "notes": "- **Open books are looked at again for parts.** When an update of Split+ finds more parts, books that are still open get\n  them too. Your lines, names and chapter starts stay. What is new is marked \"new\" in the parts check. Every part that is\n  found is cut, also in a chapter where you drew a line yourself.\n- **\"Competency-Based\" is a part of its own** and no longer called \"Case-Based\".\n- **After the chapters.** Old exam papers, practical work and appendices behind the last chapter stand in a group of\n  their own, and are not counted as chapters. One switch saves all of it or none of it. Right-click a chapter and\n  choose \"Chapters end here\" where Split+ did not see it by itself. It is remembered for the book.\n- **All front pages can be looked at in the table,** with Left and Right or by pressing a small page.\n- **A damaged PDF of a few pages could close Split+** while its parts were looked for. Fixed.\n- Checks: full (tools.checks)"
 }
