@@ -1,8 +1,8 @@
 {
   "app": "Split+",
-  "version": "2.23.0",
-  "url": "https://github.com/acgupta-gh/split-plus-releases/releases/download/v2.23.0/SplitPlus_Setup_2.23.0.exe",
-  "sha256": "739837eb3800fb030c555277641174da1ae978254037ba5e242b67148c32cd0a",
-  "size": 78486426,
-  "notes": "All of this is on the new screens.\n\n- **Export only what you pick.** Export > \"Only what I pick\" opens a table of ticks: chapters down the side, kinds of part\n  across the top, and whole chapters too. Each picked part becomes a file of its own that carries its chapter's name, or one\n  PDF for each kind. They go into a folder of their own; your full export is not touched.\n- **A chapter can start part-way down a page.** Press the place on the large page, or use Shift+Up and Shift+Down. The line\n  goes to the nearest white space, never through print. The chapter before then ends there. It works for a new chapter and in\n  the table too, is one step for Ctrl+Z, and is remembered for the book. Only one chapter can begin on a page.\n- **Enlarge a page:** Z, the mouse wheel, or the button under it. The line can be placed there too.\n- **Take a name from the page:** press T, then the heading. Its words go into the name box; Enter keeps them.\n- **The export says about how long it still needs.**\n- **All parts counts the chapters only.** What comes after the last chapter has rows and a switch of its own.\n- **The Welcome guide describes the new screens.**\n- \"Show it large\" in All pages is now called \"Show it with its chapter\".\n- Checks: full (tools.checks)"
+  "version": "2.24.0",
+  "url": "https://github.com/acgupta-gh/split-plus-releases/releases/download/v2.24.0/SplitPlus_Setup_2.24.0.exe",
+  "sha256": "55ca2fc89d9f267f004877b6f9a49bbec63829e4b206a9a6bfe9473016c4620d",
+  "size": 78496834,
+  "notes": "- **Parts that begin half-way down a page are found.** Split+ now reads the whole of every scanned page. Before, it read\n  only a few lines from the top, and on tinted paper it stopped there: in one book it found 28 of 49 parts, now all 49.\n- **The cut goes in the white above a heading and the picture beside it.** In books with an icon beside the heading the last\n  answer of the part before could land in the wrong file.\n- **Books that are open are looked at again.** What is new is marked \"new\"; your lines, names and chapter starts stay.\n- **The banner \"QUESTIONS\" goes with the first part of questions** and is no longer the last line of the theory.\n- A PC without Windows text recognition no longer loses scanned pages that carry their own text.\n- The first look through a scanned book takes a little longer (about 40 seconds more for 640 pages); it is kept afterwards.\n- Checks: full (tools.checks)"
 }
