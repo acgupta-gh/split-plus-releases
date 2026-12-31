@@ -1,8 +1,8 @@
 {
   "app": "Split+",
-  "version": "2.24.0",
-  "url": "https://github.com/acgupta-gh/split-plus-releases/releases/download/v2.24.0/SplitPlus_Setup_2.24.0.exe",
-  "sha256": "55ca2fc89d9f267f004877b6f9a49bbec63829e4b206a9a6bfe9473016c4620d",
-  "size": 78496834,
-  "notes": "- **Parts that begin half-way down a page are found.** Split+ now reads the whole of every scanned page. Before, it read\n  only a few lines from the top, and on tinted paper it stopped there: in one book it found 28 of 49 parts, now all 49.\n- **The cut goes in the white above a heading and the picture beside it.** In books with an icon beside the heading the last\n  answer of the part before could land in the wrong file.\n- **Books that are open are looked at again.** What is new is marked \"new\"; your lines, names and chapter starts stay.\n- **The banner \"QUESTIONS\" goes with the first part of questions** and is no longer the last line of the theory.\n- A PC without Windows text recognition no longer loses scanned pages that carry their own text.\n- The first look through a scanned book takes a little longer (about 40 seconds more for 640 pages); it is kept afterwards.\n- Checks: full (tools.checks)"
+  "version": "2.25.0",
+  "url": "https://github.com/acgupta-gh/split-plus-releases/releases/download/v2.25.0/SplitPlus_Setup_2.25.0.exe",
+  "sha256": "b47e4e7e7c040b9f733543530f0b6744778d9a9d74ee829c4bd47ce18fc49265",
+  "size": 78554462,
+  "notes": "All of this is on the new screens. Nothing was taken away, and every key does what it did.\n\n- **A simpler bar: Chapters, Parts, Pages, Export.** Each shows how much is left in it, or a tick. One line under it holds the\n  views of that place: one by one or as a table, the whole book or chapter by chapter, all pages or bad pages.\n- **Questions come in that order too:** first all about chapters, then parts, then pages.\n- **All parts of the book in one table (W):** chapters down the side, kinds of part across the top, the page each begins on.\n  A part that most other chapters have is marked \"not found\"; press it and Split+ shows the pages where it most likely is.\n  Press its heading, then Enter. \"Not in this chapter\" is remembered for the book.\n- **A start page:** split a book, cut one chapter into parts, join PDFs, or collect one chapter from many books. The house at\n  the left opens it; Esc goes back to the book.\n- **One menu** for History, settings, dark look, keys, help and the old screens (F12).\n- \"Rename in every chapter\" opens the new table. Z and the mouse wheel enlarge a page there too.\n- In All pages the page picked last could stand a little below the edge of the window.\n- Checks: full (tools.checks)"
 }
